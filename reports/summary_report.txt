@@ -1,0 +1,44 @@
+=== AUTOMATED DATA CLEANING & SUMMARY REPORT ===
+
+Dataset Shape: (341, 9)
+Duplicates Removed: 0
+Invalid Rows Removed: 0
+
+--- Revenue by Region ---
+        Total_Revenue  Avg_Revenue  Total_Orders
+Region                                          
+East        735237.68      7426.64            99
+North       563505.17      7043.81            80
+South       480131.58      6001.64            80
+West        565810.50      6900.13            82
+
+--- Revenue by Category ---
+                Total_Revenue  Avg_Revenue  Total_Orders
+Category                                                
+Apparel             550379.40      6711.94            82
+Electronics         683515.71      7679.95            89
+Home & Kitchen      505982.21      6246.69            81
+Sports              604807.61      6795.59            89
+
+--- Top 5 Products ---
+Product
+Bluetooth Speaker    208157.48
+Wireless Earbuds     194188.71
+Cookware Set         193479.22
+Cotton T-Shirt       182314.79
+Tennis Racket        164720.05
+
+--- Monthly Revenue ---
+    Month No    Revenue
+0          1  154154.53
+1          2  139624.61
+2          3  201328.65
+3          4  161802.79
+4          5  150130.15
+5          6  176025.95
+6          7  263947.55
+7          8  282727.71
+8          9  186998.44
+9         10  215321.97
+10        11  209490.73
+11        12  203131.85
